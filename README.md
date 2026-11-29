@@ -1,6 +1,3 @@
-# hr-attrition-analysis
-HR attrition analysis: drivers, flight risk and 12-month forecast of leavers (Python, Power BI)
-
 # Employee Attrition Analysis
 
 Why staff leave a 1,450-person distribution company, who is most at risk, and how many leavers to plan for next year.
