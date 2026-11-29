@@ -18,6 +18,13 @@ The HR Director of Volta Distribution Ltd (a fictional company in Ghana) was con
 - **Pay below peers and long waits for promotion matter.** Staff paid 10% more than their peers have about 15% lower odds of leaving. Staff who have waited four or more years for promotion have 70% higher odds.
 - **About 246 leavers are expected in the next 12 months** (likely range 198 to 294), peaking in January. The estimated replacement cost is **GHS 3.3 million**.
 
+- ## Power BI dashboard
+![Power BI dashboard: attrition overview](outputs/dashboard_overview.png)
+
+The dashboard can be filtered by department, job level and gender. Download it from `dashboard/attrition_dashboard.pbix` and open it in Power BI Desktop.
+
+*Note: the dashboard shows leavers as a share of everyone employed during the year (15.9%). The headline figure of 19.3% divides by average headcount, the standard HR measure. Rates by department, overtime and other groups are the same in both.*
+
 ![Overtime and attrition](outputs/chart_overtime.png)
 
 ## Recommendations
@@ -54,6 +61,7 @@ Cutting attrition by a fifth would save about **GHS 665,000 a year**.
 | 5 | Two date formats in hire_date | about 70 | Both formats read correctly |
 | 6 | Impossible ages (3, 199, 220) | 3 | Replaced with median age for the job level |
 | 7 | Missing satisfaction, distance and training values | 44, 30, 23 | Filled with the department median |
+| 8 | Hire date later than exit date | 6 | Excluded from length-of-service analysis |
 
 ## Responsible use
 - Risk scores are reported by department only and should guide supportive action, not decisions about individuals.
@@ -71,6 +79,7 @@ Cutting attrition by a fifth would save about **GHS 665,000 a year**.
 | `notebooks/` | `attrition_analysis.ipynb`: the full analysis, step by step |
 | `data/` | Raw data (`employees.csv`, `monthly_headcount.csv`) and the cleaned file |
 | `outputs/` | Charts, odds ratios, risk counts by department and the 12-month forecast |
+| `dashboard/` | Power BI file (`attrition_dashboard.pbix`) |
 
 ## Tools
 Python (pandas, NumPy, SciPy, statsmodels, scikit-learn, matplotlib), Google Colab, Power BI
