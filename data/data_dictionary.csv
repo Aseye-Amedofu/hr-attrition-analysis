@@ -1,0 +1,30 @@
+file,column,description
+employees.csv,employee_id,Unique staff ID (VD0001...). Some IDs appear twice: these are duplicate records.
+employees.csv,gender,Male / Female
+employees.csv,age,Age in years at 30 June 2026. Contains a few impossible values to fix.
+employees.csv,marital_status,Single / Married / Divorced
+employees.csv,education,Highest qualification
+employees.csv,department,Department. Spelling and spacing are inconsistent in the raw file.
+employees.csv,job_role,Job title
+employees.csv,job_level,1 (entry) to 5 (senior manager)
+employees.csv,hire_date,Date joined. Mostly YYYY-MM-DD; some rows are DD/MM/YYYY.
+employees.csv,monthly_income_ghs,"Gross monthly pay in Ghana cedis. Some rows are stored as text, e.g. 'GHS 4,500'."
+employees.csv,overtime,"Works regular overtime. Yes/No, with some Y/N."
+employees.csv,distance_from_home_km,Commute distance in km. Some blanks.
+employees.csv,job_satisfaction,"1 Low, 2 Medium, 3 High, 4 Very high. Some blanks."
+employees.csv,environment_satisfaction,"1 to 4, as above"
+employees.csv,work_life_balance,"1 Bad, 2 Good, 3 Better, 4 Best"
+employees.csv,manager_rating,"Employee's rating of their line manager, 1 to 5"
+employees.csv,performance_rating,"Last appraisal score, 1 to 5"
+employees.csv,years_since_last_promotion,Whole years
+employees.csv,training_hours_last_year,Formal training hours in the last 12 months. Some blanks.
+employees.csv,num_previous_employers,Count of previous employers
+employees.csv,attrition,Yes = left between 1 Jul 2025 and 30 Jun 2026
+employees.csv,exit_date,Date of leaving (blank if still employed)
+employees.csv,exit_reason,Main reason from exit interview (blank if still employed)
+monthly_headcount.csv,month,YYYY-MM
+monthly_headcount.csv,department,Clean department name
+monthly_headcount.csv,opening_headcount,Staff at start of month
+monthly_headcount.csv,hires,New starters in month
+monthly_headcount.csv,exits,Leavers in month
+monthly_headcount.csv,closing_headcount,opening + hires - exits
